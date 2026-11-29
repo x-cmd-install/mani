@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1550,
       "digest": "sha256:9f291fe58910ff57b5c57235cf17eb164561e79afd8a793678b32fc79c4ab8db",
-      "download_count": 943,
+      "download_count": 960,
       "created_at": "2026-05-15T17:26:01Z",
       "updated_at": "2026-05-15T17:26:01Z",
       "browser_download_url": "https://github.com/alajmo/mani/releases/download/v0.32.1/checksums.txt"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3015150,
       "digest": "sha256:c5d98821de05e8b4b519ddc6a84b8dbe56d83017d29a030ef60ea55ef1c75a33",
-      "download_count": 1047,
+      "download_count": 1048,
       "created_at": "2026-05-15T17:25:59Z",
       "updated_at": "2026-05-15T17:25:59Z",
       "browser_download_url": "https://github.com/alajmo/mani/releases/download/v0.32.1/mani_0.32.1_darwin_arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 3167196,
       "digest": "sha256:b4aee0b35938bc76a387c4baa7b68cc11287ceca6a8e8b3de8fdc7fae182fb81",
-      "download_count": 13614,
+      "download_count": 13729,
       "created_at": "2026-05-15T17:25:58Z",
       "updated_at": "2026-05-15T17:25:58Z",
       "browser_download_url": "https://github.com/alajmo/mani/releases/download/v0.32.1/mani_0.32.1_linux_amd64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 2906611,
       "digest": "sha256:19d28407d2c81be9c2ba844dad4ef5ad59764a44be5356af8fa0e99ed5dab817",
-      "download_count": 1368,
+      "download_count": 1370,
       "created_at": "2026-05-15T17:25:59Z",
       "updated_at": "2026-05-15T17:25:59Z",
       "browser_download_url": "https://github.com/alajmo/mani/releases/download/v0.32.1/mani_0.32.1_linux_arm64.tar.gz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 3132372,
       "digest": "sha256:bf5fe724f69ec137b15fbd1144b5f0f280805b1f19d260a12e26a3639de22591",
-      "download_count": 54,
+      "download_count": 55,
       "created_at": "2026-05-15T17:25:58Z",
       "updated_at": "2026-05-15T17:25:58Z",
       "browser_download_url": "https://github.com/alajmo/mani/releases/download/v0.32.1/mani_0.32.1_windows_386.zip"
