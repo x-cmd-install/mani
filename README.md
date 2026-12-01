@@ -26,13 +26,13 @@ Total: **24,156** lines of code across **207** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **3.2 / 10**
+Overall score: **3.6 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (2/10) — Found 7/29 approved changesets -- score normalized to 2
-- **Maintained** (0/10) — 0 commit(s) and 1 issue activity found in the last 90 days -- score normalized to 0
+- **Code-Review** (2/10) — Found 8/29 approved changesets -- score normalized to 2
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
 
@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 797 · **Forks**: 44 · **Open issues**: 66 · **Contributors**: 11
+- **Stars**: 798 · **Forks**: 44 · **Open issues**: 66 · **Contributors**: 11
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 5 | 1 | 1 | 0 | 5 |
-| last60d | 2026-10-01 | 0 | 5 | 1 | 1 | 0 | 5 |
-| 90d | 2026-09-01 | 0 | 5 | 1 | 1 | 1 | 5 |
-| last180d | 2026-06-03 | 0 | 5 | 1 | 1 | 1 | 5 |
-| 360d | 2025-12-05 | 3 | 12 | 1 | 5 | 2 | 13 |
-| last720d | 2024-12-10 | 7 | 20 | 2 | 18 | 8 | 38 |
+| 30d | 2026-11-01 | 0 | 5 | 1 | 1 | 0 | 5 |
+| last60d | 2026-10-02 | 0 | 5 | 1 | 1 | 0 | 5 |
+| 90d | 2026-09-02 | 0 | 5 | 1 | 1 | 1 | 5 |
+| last180d | 2026-06-04 | 0 | 5 | 1 | 1 | 1 | 5 |
+| 360d | 2025-12-06 | 2 | 12 | 1 | 5 | 2 | 13 |
+| last720d | 2024-12-11 | 7 | 20 | 2 | 18 | 8 | 38 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for mani lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:19:56Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:09:25Z._
