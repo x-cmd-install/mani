@@ -14,15 +14,15 @@ x install mani
 
 ## 代码洞察
 
-合计: **24,156** 行代码（覆盖前 5 种语言、共 **207** 个文件）。
+合计: **39,406** 行代码（覆盖前 5 种语言、共 **346** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 16,305 | 895 | 2,675 | 113 |
-| Yaml | 5,452 | 4 | 1,058 | 86 |
+| Go | 30,253 | 3,035 | 4,065 | 157 |
+| Yaml | 6,684 | 193 | 1,323 | 179 |
 | Svg | 2,051 | 320 | 1 | 3 |
-| Bash | 185 | 8 | 32 | 3 |
-| Sh | 65 | 4 | 17 | 2 |
+| Bash | 253 | 35 | 37 | 5 |
+| Sh | 65 | 5 | 17 | 2 |
 
 ## OpenSSF Scorecard 评分
 
@@ -42,8 +42,8 @@ x install mani
 
 ## 发布
 
-- **最新版本**: `v0.32.1` (2026-05-15)
-- **最近提交**: 2026-11-27
+- **最新版本**: `v0.33.0` (2026-12-05)
+- **最近提交**: 2026-12-05
 - **Release 含资产**: 17 个
 
 ## 流行度
@@ -52,40 +52,40 @@ x install mani
 
 ## 累计统计
 
-- **发布数**: 24 · **已合并 PR**: 59 · **开放 PR**: 2 · **已关闭 issue**: 48 · **开放 issue**: 18 · **提交数**: 202
+- **发布数**: 25 · **已合并 PR**: 62 · **开放 PR**: 2 · **已关闭 issue**: 51 · **开放 issue**: 15 · **提交数**: 205
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 5 | 1 | 1 | 0 | 5 |
-| last60d | 2026-10-06 | 0 | 5 | 1 | 1 | 0 | 5 |
-| 90d | 2026-09-06 | 0 | 5 | 1 | 1 | 1 | 5 |
-| last180d | 2026-06-08 | 0 | 5 | 1 | 1 | 1 | 5 |
-| 360d | 2025-12-10 | 2 | 12 | 1 | 5 | 2 | 13 |
-| last720d | 2024-12-15 | 7 | 20 | 2 | 18 | 8 | 38 |
+| 30d | 2026-11-06 | 1 | 8 | 1 | 1 | 0 | 8 |
+| last60d | 2026-10-07 | 1 | 8 | 1 | 1 | 0 | 8 |
+| 90d | 2026-09-07 | 1 | 8 | 1 | 2 | 0 | 8 |
+| last180d | 2026-06-09 | 1 | 8 | 1 | 2 | 0 | 8 |
+| 360d | 2025-12-11 | 3 | 15 | 1 | 6 | 1 | 16 |
+| last720d | 2024-12-16 | 8 | 23 | 2 | 19 | 7 | 41 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/alajmo/mani/releases/download/v0.32.1/checksums.txt) | 1.5 KiB | `other` |
-| [mani_0.32.1_darwin_amd64.tar.gz](https://github.com/alajmo/mani/releases/download/v0.32.1/mani_0.32.1_darwin_amd64.tar.gz) | 3.1 MiB | `native/darwin/x64` |
-| [mani_0.32.1_darwin_arm64.tar.gz](https://github.com/alajmo/mani/releases/download/v0.32.1/mani_0.32.1_darwin_arm64.tar.gz) | 2.9 MiB | `native/darwin/arm64` |
-| [mani_0.32.1_freebsd_386.tar.gz](https://github.com/alajmo/mani/releases/download/v0.32.1/mani_0.32.1_freebsd_386.tar.gz) | 2.8 MiB | `native/unknown` |
-| [mani_0.32.1_freebsd_amd64.tar.gz](https://github.com/alajmo/mani/releases/download/v0.32.1/mani_0.32.1_freebsd_amd64.tar.gz) | 3.0 MiB | `native/linux/x64` |
-| [mani_0.32.1_linux_386.tar.gz](https://github.com/alajmo/mani/releases/download/v0.32.1/mani_0.32.1_linux_386.tar.gz) | 2.8 MiB | `native/unknown` |
-| [mani_0.32.1_linux_amd64.tar.gz](https://github.com/alajmo/mani/releases/download/v0.32.1/mani_0.32.1_linux_amd64.tar.gz) | 3.0 MiB | `native/linux/x64` |
-| [mani_0.32.1_linux_arm.tar.gz](https://github.com/alajmo/mani/releases/download/v0.32.1/mani_0.32.1_linux_arm.tar.gz) | 2.8 MiB | `native/linux/arm` |
-| [mani_0.32.1_linux_arm64.tar.gz](https://github.com/alajmo/mani/releases/download/v0.32.1/mani_0.32.1_linux_arm64.tar.gz) | 2.8 MiB | `native/linux/arm64` |
-| [mani_0.32.1_netbsd_386.tar.gz](https://github.com/alajmo/mani/releases/download/v0.32.1/mani_0.32.1_netbsd_386.tar.gz) | 2.8 MiB | `native/unknown` |
-| [mani_0.32.1_netbsd_amd64.tar.gz](https://github.com/alajmo/mani/releases/download/v0.32.1/mani_0.32.1_netbsd_amd64.tar.gz) | 3.0 MiB | `native/linux/x64` |
-| [mani_0.32.1_netbsd_arm.tar.gz](https://github.com/alajmo/mani/releases/download/v0.32.1/mani_0.32.1_netbsd_arm.tar.gz) | 2.8 MiB | `native/linux/arm` |
-| [mani_0.32.1_netbsd_arm64.tar.gz](https://github.com/alajmo/mani/releases/download/v0.32.1/mani_0.32.1_netbsd_arm64.tar.gz) | 2.8 MiB | `native/linux/arm64` |
-| [mani_0.32.1_openbsd_386.tar.gz](https://github.com/alajmo/mani/releases/download/v0.32.1/mani_0.32.1_openbsd_386.tar.gz) | 2.8 MiB | `native/unknown` |
-| [mani_0.32.1_openbsd_amd64.tar.gz](https://github.com/alajmo/mani/releases/download/v0.32.1/mani_0.32.1_openbsd_amd64.tar.gz) | 3.0 MiB | `native/linux/x64` |
-| [mani_0.32.1_windows_386.zip](https://github.com/alajmo/mani/releases/download/v0.32.1/mani_0.32.1_windows_386.zip) | 3.0 MiB | `native/win/x64` |
-| [mani_0.32.1_windows_amd64.zip](https://github.com/alajmo/mani/releases/download/v0.32.1/mani_0.32.1_windows_amd64.zip) | 3.1 MiB | `native/win/x64` |
+| [checksums.txt](https://github.com/alajmo/mani/releases/download/v0.33.0/checksums.txt) | 1.5 KiB | `other` |
+| [mani_0.33.0_darwin_amd64.tar.gz](https://github.com/alajmo/mani/releases/download/v0.33.0/mani_0.33.0_darwin_amd64.tar.gz) | 3.5 MiB | `native/darwin/x64` |
+| [mani_0.33.0_darwin_arm64.tar.gz](https://github.com/alajmo/mani/releases/download/v0.33.0/mani_0.33.0_darwin_arm64.tar.gz) | 3.2 MiB | `native/darwin/arm64` |
+| [mani_0.33.0_freebsd_386.tar.gz](https://github.com/alajmo/mani/releases/download/v0.33.0/mani_0.33.0_freebsd_386.tar.gz) | 3.2 MiB | `native/unknown` |
+| [mani_0.33.0_freebsd_amd64.tar.gz](https://github.com/alajmo/mani/releases/download/v0.33.0/mani_0.33.0_freebsd_amd64.tar.gz) | 3.4 MiB | `native/linux/x64` |
+| [mani_0.33.0_linux_386.tar.gz](https://github.com/alajmo/mani/releases/download/v0.33.0/mani_0.33.0_linux_386.tar.gz) | 3.2 MiB | `native/unknown` |
+| [mani_0.33.0_linux_amd64.tar.gz](https://github.com/alajmo/mani/releases/download/v0.33.0/mani_0.33.0_linux_amd64.tar.gz) | 3.4 MiB | `native/linux/x64` |
+| [mani_0.33.0_linux_arm.tar.gz](https://github.com/alajmo/mani/releases/download/v0.33.0/mani_0.33.0_linux_arm.tar.gz) | 3.2 MiB | `native/linux/arm` |
+| [mani_0.33.0_linux_arm64.tar.gz](https://github.com/alajmo/mani/releases/download/v0.33.0/mani_0.33.0_linux_arm64.tar.gz) | 3.1 MiB | `native/linux/arm64` |
+| [mani_0.33.0_netbsd_386.tar.gz](https://github.com/alajmo/mani/releases/download/v0.33.0/mani_0.33.0_netbsd_386.tar.gz) | 3.2 MiB | `native/unknown` |
+| [mani_0.33.0_netbsd_amd64.tar.gz](https://github.com/alajmo/mani/releases/download/v0.33.0/mani_0.33.0_netbsd_amd64.tar.gz) | 3.4 MiB | `native/linux/x64` |
+| [mani_0.33.0_netbsd_arm.tar.gz](https://github.com/alajmo/mani/releases/download/v0.33.0/mani_0.33.0_netbsd_arm.tar.gz) | 3.1 MiB | `native/linux/arm` |
+| [mani_0.33.0_netbsd_arm64.tar.gz](https://github.com/alajmo/mani/releases/download/v0.33.0/mani_0.33.0_netbsd_arm64.tar.gz) | 3.1 MiB | `native/linux/arm64` |
+| [mani_0.33.0_openbsd_386.tar.gz](https://github.com/alajmo/mani/releases/download/v0.33.0/mani_0.33.0_openbsd_386.tar.gz) | 3.2 MiB | `native/unknown` |
+| [mani_0.33.0_openbsd_amd64.tar.gz](https://github.com/alajmo/mani/releases/download/v0.33.0/mani_0.33.0_openbsd_amd64.tar.gz) | 3.4 MiB | `native/linux/x64` |
+| [mani_0.33.0_windows_386.zip](https://github.com/alajmo/mani/releases/download/v0.33.0/mani_0.33.0_windows_386.zip) | 3.3 MiB | `native/win/x64` |
+| [mani_0.33.0_windows_amd64.zip](https://github.com/alajmo/mani/releases/download/v0.33.0/mani_0.33.0_windows_amd64.zip) | 3.5 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -96,4 +96,4 @@ mani 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261205.yml` · 2026-12-05T07:50:07Z._
+_数据快照: `data/card/261206.yml` · 2026-12-06T07:28:28Z._
