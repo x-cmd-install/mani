@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 802 · **Forks**: 45 · **Open issues**: 66 · **Contributors**: 11
+- **Stars**: 803 · **Forks**: 46 · **Open issues**: 67 · **Contributors**: 11
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 75 · **Open PRs**: 1 · **Closed issues**: 64 · **Open issues**: 2 · **Commits**: 219
+- **Releases**: 28 · **Merged PRs**: 75 · **Open PRs**: 1 · **Closed issues**: 64 · **Open issues**: 3 · **Commits**: 219
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 4 | 21 | 0 | 1 | 0 | 22 |
-| last60d | 2026-10-09 | 4 | 21 | 0 | 1 | 0 | 22 |
-| 90d | 2026-09-09 | 4 | 21 | 0 | 2 | 0 | 22 |
-| last180d | 2026-06-11 | 4 | 21 | 0 | 2 | 0 | 22 |
-| 360d | 2025-12-13 | 6 | 28 | 0 | 7 | 0 | 30 |
-| last720d | 2024-12-18 | 11 | 36 | 1 | 25 | 1 | 55 |
+| 30d | 2026-11-09 | 4 | 21 | 0 | 1 | 1 | 22 |
+| last60d | 2026-10-10 | 4 | 21 | 0 | 1 | 1 | 22 |
+| 90d | 2026-09-10 | 4 | 21 | 0 | 2 | 1 | 22 |
+| last180d | 2026-06-12 | 4 | 21 | 0 | 2 | 1 | 22 |
+| 360d | 2025-12-14 | 6 | 28 | 0 | 7 | 1 | 30 |
+| last720d | 2024-12-19 | 11 | 36 | 1 | 25 | 2 | 55 |
 
 ## Release assets
 
@@ -105,4 +105,4 @@ Install metadata for mani lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:08:40Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:32:12Z._
