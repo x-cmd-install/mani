@@ -14,14 +14,14 @@ x install mani
 
 ## Code insight
 
-Total: **43,611** lines of code across **382** files in the top 5 languages.
+Total: **44,644** lines of code across **391** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 33,990 | 3,641 | 4,404 | 171 |
-| Yaml | 7,107 | 220 | 1,408 | 200 |
+| Go | 34,887 | 3,718 | 4,494 | 175 |
+| Yaml | 7,205 | 228 | 1,424 | 204 |
 | Svg | 2,051 | 320 | 1 | 3 |
-| Bash | 294 | 48 | 41 | 6 |
+| Bash | 331 | 56 | 48 | 7 |
 | Sh | 65 | 5 | 17 | 2 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.35.1` (2026-12-06)
-- **Last commit**: 2026-12-06
+- **Last commit**: 2026-12-09
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 803 · **Forks**: 46 · **Open issues**: 67 · **Contributors**: 11
+- **Stars**: 804 · **Forks**: 46 · **Open issues**: 67 · **Contributors**: 12
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 75 · **Open PRs**: 1 · **Closed issues**: 64 · **Open issues**: 3 · **Commits**: 219
+- **Releases**: 28 · **Merged PRs**: 76 · **Open PRs**: 1 · **Closed issues**: 64 · **Open issues**: 3 · **Commits**: 220
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 4 | 21 | 0 | 1 | 1 | 22 |
-| last60d | 2026-10-10 | 4 | 21 | 0 | 1 | 1 | 22 |
-| 90d | 2026-09-10 | 4 | 21 | 0 | 2 | 1 | 22 |
-| last180d | 2026-06-12 | 4 | 21 | 0 | 2 | 1 | 22 |
-| 360d | 2025-12-14 | 6 | 28 | 0 | 7 | 1 | 30 |
-| last720d | 2024-12-19 | 11 | 36 | 1 | 25 | 2 | 55 |
+| 30d | 2026-11-10 | 4 | 22 | 0 | 1 | 1 | 23 |
+| last60d | 2026-10-11 | 4 | 22 | 0 | 1 | 1 | 23 |
+| 90d | 2026-09-11 | 4 | 22 | 0 | 2 | 1 | 23 |
+| last180d | 2026-06-13 | 4 | 22 | 0 | 2 | 1 | 23 |
+| 360d | 2025-12-15 | 6 | 29 | 0 | 7 | 1 | 31 |
+| last720d | 2024-12-20 | 11 | 37 | 1 | 25 | 2 | 56 |
 
 ## Release assets
 
@@ -87,15 +87,6 @@ Lowest-scoring checks:
 | [mani_0.35.1_windows_386.zip](https://github.com/alajmo/mani/releases/download/v0.35.1/mani_0.35.1_windows_386.zip) | 3.4 MiB | `native/win/x64` |
 | [mani_0.35.1_windows_amd64.zip](https://github.com/alajmo/mani/releases/download/v0.35.1/mani_0.35.1_windows_amd64.zip) | 3.6 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **12** distros on [repology.org](https://repology.org/project/mani). **1** are ✅ on the latest upstream release, **10** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.35.1` | ✅ latest |
-| Nix unstable | `0.32.1` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for mani lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `mani` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -105,4 +96,4 @@ Install metadata for mani lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:32:12Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:25:34Z._
