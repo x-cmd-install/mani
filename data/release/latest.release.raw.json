@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1550,
       "digest": "sha256:0038a46238e8757b22aa0725da270e97ed175e96d302dde614f93cb5991a6eb6",
-      "download_count": 24,
+      "download_count": 32,
       "created_at": "2026-12-06T17:47:42Z",
       "updated_at": "2026-12-06T17:47:42Z",
       "browser_download_url": "https://github.com/alajmo/mani/releases/download/v0.35.1/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3730300,
       "digest": "sha256:2975b83a459443ce39efae3fa15e5382440cec99bc66fad0cd6ea8fae6da0f70",
-      "download_count": 19,
+      "download_count": 20,
       "created_at": "2026-12-06T17:47:38Z",
       "updated_at": "2026-12-06T17:47:39Z",
       "browser_download_url": "https://github.com/alajmo/mani/releases/download/v0.35.1/mani_0.35.1_darwin_amd64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3452894,
       "digest": "sha256:fc991601e8f88698c7a7e3a0b4b0c0c6a3af631ed3f3b2f00d9e05f6bb044675",
-      "download_count": 88,
+      "download_count": 111,
       "created_at": "2026-12-06T17:47:39Z",
       "updated_at": "2026-12-06T17:47:40Z",
       "browser_download_url": "https://github.com/alajmo/mani/releases/download/v0.35.1/mani_0.35.1_darwin_arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 3674117,
       "digest": "sha256:3205b0f291f83bb14430e2528f6572936f5adebf0af548aaf58a38be623427e3",
-      "download_count": 270,
+      "download_count": 344,
       "created_at": "2026-12-06T17:47:40Z",
       "updated_at": "2026-12-06T17:47:41Z",
       "browser_download_url": "https://github.com/alajmo/mani/releases/download/v0.35.1/mani_0.35.1_linux_amd64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 3325430,
       "digest": "sha256:603f421ef4f60360307833690b5f67d799cab36eedd447507b20c80d80a4a09e",
-      "download_count": 41,
+      "download_count": 59,
       "created_at": "2026-12-06T17:47:38Z",
       "updated_at": "2026-12-06T17:47:39Z",
       "browser_download_url": "https://github.com/alajmo/mani/releases/download/v0.35.1/mani_0.35.1_linux_arm64.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 3394820,
       "digest": "sha256:9d8c2e87cb0b3dfc9673f8dcf2d624f38af62b5abdb820ad59af9241828be68c",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-12-06T17:47:41Z",
       "updated_at": "2026-12-06T17:47:42Z",
       "browser_download_url": "https://github.com/alajmo/mani/releases/download/v0.35.1/mani_0.35.1_netbsd_arm.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 3311091,
       "digest": "sha256:ff304ae37ca9ef86cdc478dcf7e3033e4e61d846ec6235b6839c0df857e93b33",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-12-06T17:47:41Z",
       "updated_at": "2026-12-06T17:47:41Z",
       "browser_download_url": "https://github.com/alajmo/mani/releases/download/v0.35.1/mani_0.35.1_netbsd_arm64.tar.gz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 3809446,
       "digest": "sha256:d876be2dbcbe3cda174d46a714afcd660853f148a0d14f0f6259a6ae77be252f",
-      "download_count": 47,
+      "download_count": 72,
       "created_at": "2026-12-06T17:47:41Z",
       "updated_at": "2026-12-06T17:47:42Z",
       "browser_download_url": "https://github.com/alajmo/mani/releases/download/v0.35.1/mani_0.35.1_windows_amd64.zip"
