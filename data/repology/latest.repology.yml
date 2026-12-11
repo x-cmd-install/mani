@@ -1,25 +1,3 @@
-- repo: nix_stable_25_11
-  srcname: mani
-  visiblename: mani
-  version: 0.32.0
-  origversion: null
-  status: outdated
-  summary: CLI tool to help you manage multiple repositories
-  maintainers:
-    - phanirithvij2000@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: mani
-  visiblename: mani
-  version: 0.31.1
-  origversion: null
-  status: outdated
-  summary: CLI tool to help you manage multiple repositories
-  maintainers:
-    - phanirithvij2000@gmail.com
-  licenses:
-    - MIT
 - repo: aur
   srcname: mani
   binname: mani
@@ -94,6 +72,28 @@
     - fallback-mnt-nix@repology
   licenses:
     - MIT
+- repo: nix_stable_25_05
+  srcname: mani
+  visiblename: mani
+  version: 0.31.1
+  origversion: null
+  status: outdated
+  summary: CLI tool to help you manage multiple repositories
+  maintainers:
+    - phanirithvij2000@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: mani
+  visiblename: mani
+  version: 0.32.0
+  origversion: null
+  status: outdated
+  summary: CLI tool to help you manage multiple repositories
+  maintainers:
+    - phanirithvij2000@gmail.com
+  licenses:
+    - MIT
 - repo: nix_stable_26_05
   srcname: mani
   visiblename: mani
@@ -119,7 +119,7 @@
 - repo: nix_unstable
   srcname: mani
   visiblename: mani
-  version: 0.32.1
+  version: 0.33.0
   origversion: null
   status: outdated
   summary: CLI tool to help you manage multiple repositories
