@@ -14,11 +14,11 @@ x install mani
 
 ## Code insight
 
-Total: **44,644** lines of code across **391** files in the top 5 languages.
+Total: **44,687** lines of code across **392** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 34,887 | 3,718 | 4,494 | 175 |
+| Go | 34,930 | 3,721 | 4,501 | 176 |
 | Yaml | 7,205 | 228 | 1,424 | 204 |
 | Svg | 2,051 | 320 | 1 | 3 |
 | Bash | 331 | 56 | 48 | 7 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.35.1` (2026-12-06)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-12
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 805 · **Forks**: 47 · **Open issues**: 68 · **Contributors**: 12
+- **Stars**: 805 · **Forks**: 47 · **Open issues**: 68 · **Contributors**: 13
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 76 · **Open PRs**: 2 · **Closed issues**: 64 · **Open issues**: 4 · **Commits**: 220
+- **Releases**: 28 · **Merged PRs**: 77 · **Open PRs**: 1 · **Closed issues**: 65 · **Open issues**: 3 · **Commits**: 221
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 4 | 22 | 1 | 1 | 2 | 23 |
-| last60d | 2026-10-12 | 4 | 22 | 1 | 1 | 2 | 23 |
-| 90d | 2026-09-12 | 4 | 22 | 1 | 2 | 2 | 23 |
-| last180d | 2026-06-14 | 4 | 22 | 1 | 2 | 2 | 23 |
-| 360d | 2025-12-16 | 6 | 29 | 1 | 7 | 2 | 31 |
-| last720d | 2024-12-21 | 11 | 36 | 2 | 25 | 3 | 56 |
+| 30d | 2026-11-12 | 4 | 23 | 0 | 2 | 1 | 24 |
+| last60d | 2026-10-13 | 4 | 23 | 0 | 2 | 1 | 24 |
+| 90d | 2026-09-13 | 4 | 23 | 0 | 3 | 1 | 24 |
+| last180d | 2026-06-15 | 4 | 23 | 0 | 3 | 1 | 24 |
+| 360d | 2025-12-17 | 6 | 30 | 0 | 8 | 1 | 32 |
+| last720d | 2024-12-22 | 11 | 37 | 1 | 26 | 2 | 57 |
 
 ## Release assets
 
@@ -87,15 +87,6 @@ Lowest-scoring checks:
 | [mani_0.35.1_windows_386.zip](https://github.com/alajmo/mani/releases/download/v0.35.1/mani_0.35.1_windows_386.zip) | 3.4 MiB | `native/win/x64` |
 | [mani_0.35.1_windows_amd64.zip](https://github.com/alajmo/mani/releases/download/v0.35.1/mani_0.35.1_windows_amd64.zip) | 3.6 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **12** distros on [repology.org](https://repology.org/project/mani). **1** are ✅ on the latest upstream release, **10** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.35.1` | ✅ latest |
-| Nix unstable | `0.33.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for mani lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `mani` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -105,4 +96,4 @@ Install metadata for mani lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T14:59:27Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:28:37Z._
