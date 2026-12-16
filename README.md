@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 4 | 23 | 1 | 2 | 1 | 24 |
-| last60d | 2026-10-16 | 4 | 23 | 1 | 2 | 1 | 24 |
-| 90d | 2026-09-16 | 4 | 23 | 1 | 3 | 1 | 24 |
-| last180d | 2026-06-18 | 4 | 23 | 1 | 3 | 1 | 24 |
-| 360d | 2025-12-20 | 6 | 30 | 1 | 8 | 1 | 32 |
-| last720d | 2024-12-25 | 11 | 37 | 2 | 26 | 2 | 57 |
+| 30d | 2026-11-16 | 4 | 23 | 1 | 2 | 1 | 24 |
+| last60d | 2026-10-17 | 4 | 23 | 1 | 2 | 1 | 24 |
+| 90d | 2026-09-17 | 4 | 23 | 1 | 3 | 1 | 24 |
+| last180d | 2026-06-19 | 4 | 23 | 1 | 3 | 1 | 24 |
+| 360d | 2025-12-21 | 6 | 30 | 1 | 8 | 1 | 32 |
+| last720d | 2024-12-26 | 10 | 37 | 2 | 26 | 2 | 53 |
 
 ## Release assets
 
@@ -87,15 +87,6 @@ Lowest-scoring checks:
 | [mani_0.35.1_windows_386.zip](https://github.com/alajmo/mani/releases/download/v0.35.1/mani_0.35.1_windows_386.zip) | 3.4 MiB | `native/win/x64` |
 | [mani_0.35.1_windows_amd64.zip](https://github.com/alajmo/mani/releases/download/v0.35.1/mani_0.35.1_windows_amd64.zip) | 3.6 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **12** distros on [repology.org](https://repology.org/project/mani). **1** are ✅ on the latest upstream release, **10** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.35.1` | ✅ latest |
-| Nix unstable | `0.33.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for mani lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `mani` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -105,4 +96,4 @@ Install metadata for mani lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:27:31Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T13:53:19Z._
