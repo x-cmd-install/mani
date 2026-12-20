@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 29 · **Merged PRs**: 81 · **Open PRs**: 1 · **Closed issues**: 66 · **Open issues**: 3 · **Commits**: 225
+- **Releases**: 29 · **Merged PRs**: 81 · **Open PRs**: 2 · **Closed issues**: 66 · **Open issues**: 3 · **Commits**: 225
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 5 | 27 | 0 | 3 | 1 | 28 |
-| last60d | 2026-10-20 | 5 | 27 | 0 | 3 | 1 | 28 |
-| 90d | 2026-09-20 | 5 | 27 | 0 | 3 | 1 | 28 |
-| last180d | 2026-06-22 | 5 | 27 | 0 | 4 | 1 | 28 |
-| 360d | 2025-12-24 | 7 | 34 | 0 | 9 | 1 | 36 |
-| last720d | 2024-12-29 | 11 | 41 | 1 | 26 | 2 | 57 |
+| 30d | 2026-11-20 | 5 | 27 | 1 | 3 | 1 | 27 |
+| last60d | 2026-10-21 | 5 | 27 | 1 | 3 | 1 | 28 |
+| 90d | 2026-09-21 | 5 | 27 | 1 | 3 | 1 | 28 |
+| last180d | 2026-06-23 | 5 | 27 | 1 | 4 | 1 | 28 |
+| 360d | 2025-12-25 | 7 | 34 | 1 | 9 | 1 | 36 |
+| last720d | 2024-12-30 | 11 | 41 | 2 | 26 | 2 | 57 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for mani lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:11:30Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:55:44Z._
