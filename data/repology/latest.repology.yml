@@ -1,3 +1,36 @@
+- repo: nix_stable_25_05
+  srcname: mani
+  visiblename: mani
+  version: 0.31.1
+  origversion: null
+  status: outdated
+  summary: CLI tool to help you manage multiple repositories
+  maintainers:
+    - phanirithvij2000@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_24_11
+  srcname: mani
+  visiblename: mani
+  version: 0.25.0
+  origversion: null
+  status: outdated
+  summary: CLI tool to help you manage multiple repositories
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+- repo: nix_stable_24_05
+  srcname: mani
+  visiblename: mani
+  version: 0.25.0
+  origversion: null
+  status: outdated
+  summary: CLI tool to help you manage multiple repositories
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
 - repo: aur
   srcname: mani
   binname: mani
@@ -25,7 +58,7 @@
 - repo: homebrew
   srcname: mani
   visiblename: mani
-  version: 0.35.1
+  version: 0.36.0
   origversion: null
   status: newest
   summary: CLI tool to help you manage repositories
@@ -40,7 +73,7 @@
   srcname: devel/mani
   binname: mani
   visiblename: mani
-  version: 0.32.1
+  version: 0.35.1
   origversion: null
   status: outdated
   summary: CLI tool to help you manage repositories
@@ -50,39 +83,6 @@
     - MIT
   categories:
     - devel
-- repo: nix_stable_24_05
-  srcname: mani
-  visiblename: mani
-  version: 0.25.0
-  origversion: null
-  status: outdated
-  summary: CLI tool to help you manage multiple repositories
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
-  srcname: mani
-  visiblename: mani
-  version: 0.25.0
-  origversion: null
-  status: outdated
-  summary: CLI tool to help you manage multiple repositories
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: mani
-  visiblename: mani
-  version: 0.31.1
-  origversion: null
-  status: outdated
-  summary: CLI tool to help you manage multiple repositories
-  maintainers:
-    - phanirithvij2000@gmail.com
-  licenses:
-    - MIT
 - repo: nix_stable_25_11
   srcname: mani
   visiblename: mani
@@ -119,7 +119,7 @@
 - repo: nix_unstable
   srcname: mani
   visiblename: mani
-  version: 0.33.0
+  version: 0.35.1
   origversion: null
   status: outdated
   summary: CLI tool to help you manage multiple repositories
