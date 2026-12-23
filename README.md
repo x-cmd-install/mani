@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 811 · **Forks**: 49 · **Open issues**: 70 · **Contributors**: 14
+- **Stars**: 812 · **Forks**: 49 · **Open issues**: 71 · **Contributors**: 14
 
 ## Totals (cumulative)
 
-- **Releases**: 29 · **Merged PRs**: 82 · **Open PRs**: 2 · **Closed issues**: 67 · **Open issues**: 3 · **Commits**: 226
+- **Releases**: 29 · **Merged PRs**: 82 · **Open PRs**: 2 · **Closed issues**: 67 · **Open issues**: 4 · **Commits**: 226
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 5 | 27 | 1 | 4 | 1 | 28 |
-| last60d | 2026-10-23 | 5 | 28 | 1 | 4 | 1 | 29 |
-| 90d | 2026-09-23 | 5 | 28 | 1 | 4 | 1 | 29 |
-| last180d | 2026-06-25 | 5 | 28 | 1 | 5 | 1 | 29 |
-| 360d | 2025-12-27 | 7 | 35 | 1 | 10 | 1 | 37 |
-| last720d | 2025-01-01 | 11 | 42 | 2 | 26 | 2 | 58 |
+| 30d | 2026-11-23 | 5 | 26 | 1 | 3 | 2 | 28 |
+| last60d | 2026-10-24 | 5 | 28 | 1 | 4 | 2 | 29 |
+| 90d | 2026-09-24 | 5 | 28 | 1 | 4 | 2 | 29 |
+| last180d | 2026-06-26 | 5 | 28 | 1 | 5 | 2 | 29 |
+| 360d | 2025-12-28 | 7 | 35 | 1 | 10 | 2 | 37 |
+| last720d | 2025-01-02 | 11 | 42 | 2 | 26 | 3 | 58 |
 
 ## Release assets
 
@@ -87,15 +87,6 @@ Lowest-scoring checks:
 | [mani_0.36.0_windows_386.zip](https://github.com/alajmo/mani/releases/download/v0.36.0/mani_0.36.0_windows_386.zip) | 3.5 MiB | `native/win/x64` |
 | [mani_0.36.0_windows_amd64.zip](https://github.com/alajmo/mani/releases/download/v0.36.0/mani_0.36.0_windows_amd64.zip) | 3.7 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **12** distros on [repology.org](https://repology.org/project/mani). **1** are ✅ on the latest upstream release, **10** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.36.0` | ✅ latest |
-| Nix unstable | `0.35.1` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for mani lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `mani` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -105,4 +96,4 @@ Install metadata for mani lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:47:10Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:58:10Z._
