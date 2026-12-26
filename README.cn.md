@@ -58,12 +58,12 @@ x install mani
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 5 | 26 | 4 | 3 | 2 | 28 |
-| last60d | 2026-10-26 | 5 | 28 | 4 | 4 | 2 | 29 |
-| 90d | 2026-09-26 | 5 | 28 | 4 | 4 | 2 | 29 |
-| last180d | 2026-06-28 | 5 | 28 | 4 | 5 | 2 | 29 |
-| 360d | 2025-12-30 | 7 | 35 | 4 | 10 | 2 | 37 |
-| last720d | 2025-01-04 | 11 | 42 | 5 | 26 | 3 | 57 |
+| 30d | 2026-11-26 | 5 | 26 | 4 | 3 | 2 | 28 |
+| last60d | 2026-10-27 | 5 | 28 | 4 | 4 | 2 | 29 |
+| 90d | 2026-09-27 | 5 | 28 | 4 | 4 | 2 | 29 |
+| last180d | 2026-06-29 | 5 | 28 | 4 | 5 | 2 | 29 |
+| 360d | 2025-12-31 | 7 | 35 | 4 | 10 | 2 | 37 |
+| last720d | 2025-01-05 | 11 | 42 | 5 | 26 | 3 | 57 |
 
 ## Release 资产
 
@@ -87,6 +87,15 @@ x install mani
 | [mani_0.36.0_windows_386.zip](https://github.com/alajmo/mani/releases/download/v0.36.0/mani_0.36.0_windows_386.zip) | 3.5 MiB | `native/win/x64` |
 | [mani_0.36.0_windows_amd64.zip](https://github.com/alajmo/mani/releases/download/v0.36.0/mani_0.36.0_windows_amd64.zip) | 3.7 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/mani) 上共有 **14** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**12** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `0.36.0` | ✅ latest |
+| Nix unstable | `0.35.1` | ⚠️ outdated |
+
 ## 改进这些数据
 
 mani 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `mani` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -96,4 +105,4 @@ mani 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261225.yml` · 2026-12-25T05:54:41Z._
+_数据快照: `data/card/261226.yml` · 2026-12-26T05:53:17Z._
