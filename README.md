@@ -14,12 +14,12 @@ x install mani
 
 ## Code insight
 
-Total: **48,472** lines of code across **454** files in the top 5 languages.
+Total: **48,965** lines of code across **455** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 38,371 | 4,122 | 4,881 | 186 |
-| Yaml | 7,525 | 252 | 1,470 | 256 |
+| Go | 38,860 | 4,173 | 4,964 | 186 |
+| Yaml | 7,529 | 252 | 1,470 | 257 |
 | Svg | 2,051 | 320 | 1 | 3 |
 | Bash | 355 | 59 | 48 | 7 |
 | Sh | 65 | 5 | 17 | 2 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.36.0` (2026-12-18)
-- **Last commit**: 2026-12-28
+- **Last commit**: 2026-12-29
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 813 · **Forks**: 48 · **Open issues**: 71 · **Contributors**: 15
+- **Stars**: 815 · **Forks**: 48 · **Open issues**: 71 · **Contributors**: 16
 
 ## Totals (cumulative)
 
-- **Releases**: 29 · **Merged PRs**: 87 · **Open PRs**: 1 · **Closed issues**: 69 · **Open issues**: 2 · **Commits**: 231
+- **Releases**: 29 · **Merged PRs**: 88 · **Open PRs**: 0 · **Closed issues**: 70 · **Open issues**: 1 · **Commits**: 232
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 5 | 27 | 0 | 5 | 0 | 29 |
-| last60d | 2026-10-30 | 5 | 33 | 0 | 6 | 0 | 34 |
-| 90d | 2026-09-30 | 5 | 33 | 0 | 6 | 0 | 34 |
-| last180d | 2026-07-02 | 5 | 33 | 0 | 7 | 0 | 34 |
-| 360d | 2026-01-03 | 7 | 40 | 0 | 12 | 0 | 42 |
-| last720d | 2025-01-08 | 11 | 47 | 1 | 28 | 1 | 62 |
+| 30d | 2026-11-30 | 5 | 27 | 0 | 5 | 0 | 30 |
+| last60d | 2026-10-31 | 5 | 33 | 0 | 6 | 0 | 35 |
+| 90d | 2026-10-01 | 5 | 33 | 0 | 6 | 0 | 35 |
+| last180d | 2026-07-03 | 5 | 33 | 0 | 7 | 0 | 35 |
+| 360d | 2026-01-04 | 7 | 40 | 0 | 11 | 0 | 43 |
+| last720d | 2025-01-09 | 11 | 48 | 0 | 29 | 0 | 63 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for mani lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:00:51Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:12:28Z._
