@@ -26,11 +26,11 @@ x install mani
 
 ## OpenSSF Scorecard 评分
 
-总评分: **3.6 / 10**
+总评分: **4.3 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (2/10) — Found 8/29 approved changesets -- score normalized to 2
+- **Code-Review** (2/10) — Found 8/30 approved changesets -- score normalized to 2
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -58,12 +58,12 @@ x install mani
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 5 | 27 | 0 | 5 | 0 | 30 |
-| last60d | 2026-11-01 | 5 | 33 | 0 | 6 | 0 | 35 |
-| 90d | 2026-10-02 | 5 | 33 | 0 | 6 | 0 | 35 |
-| last180d | 2026-07-04 | 5 | 33 | 0 | 7 | 0 | 35 |
-| 360d | 2026-01-05 | 7 | 40 | 0 | 11 | 0 | 43 |
-| last720d | 2025-01-10 | 11 | 48 | 0 | 29 | 0 | 63 |
+| 30d | 2026-12-02 | 5 | 27 | 0 | 5 | 0 | 30 |
+| last60d | 2026-11-02 | 5 | 33 | 0 | 6 | 0 | 35 |
+| 90d | 2026-10-03 | 5 | 33 | 0 | 6 | 0 | 35 |
+| last180d | 2026-07-05 | 5 | 33 | 0 | 7 | 0 | 35 |
+| 360d | 2026-01-06 | 7 | 40 | 0 | 11 | 0 | 43 |
+| last720d | 2025-01-11 | 11 | 48 | 0 | 29 | 0 | 63 |
 
 ## Release 资产
 
@@ -96,4 +96,4 @@ mani 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T06:10:25Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T06:44:24Z._
